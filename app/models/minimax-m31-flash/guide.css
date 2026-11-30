@@ -1,0 +1,20 @@
+.detail-tabs.flash-detail-tabs { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.flash-detail-tabs button { padding: 5px 2px; }
+.flash-guide { display: grid; gap: 20px; min-width: 0; line-height: 1.75; }
+.flash-guide h3 { font-size: 15px; line-height: 1.5; margin: 0 0 8px; color: var(--ink); }
+.flash-guide p { font-size: 13px; margin: 8px 0; color: var(--ink); overflow-wrap: anywhere; }
+.flash-guide dl { border-left: 2px solid var(--green); padding-left: 10px; margin: 0; }
+.flash-guide dt, .flash-guide figcaption { color: var(--muted); font-size: 12px; }
+.flash-guide dd { margin: 3px 0 8px; overflow-wrap: anywhere; }
+.flash-guide code { font: 12px/1.55 var(--font-geist-mono); }
+.flash-example { border-block: 1px solid var(--line); padding-block: 12px; }
+.example-options, .guide-sources { display:flex; gap:6px; flex-wrap:wrap; }
+.example-options button { font:inherit; font-size:12px; border:1px solid var(--line); color:var(--ink); background:var(--paper); padding:4px 8px; border-radius:4px; cursor:pointer; }
+.example-options button[aria-pressed=true] { border-color:var(--green); color:var(--green); background:var(--field); }
+.flash-guide figure { margin:12px 0; }
+.block-strip { height:12px; background: repeating-linear-gradient(135deg,var(--field) 0 4px,var(--line) 4px 5px); border:1px solid var(--line); margin-top:6px; }
+.block-strip i { display:block; height:100%; background:var(--green); }
+.flash-guide table { width:100%; border-collapse:collapse; font-size:12px; font-variant-numeric:tabular-nums; }
+.flash-guide :is(th,td) { text-align:right; padding:5px 2px; border-bottom:1px solid var(--line); }
+.flash-guide th:first-child { text-align:left; }
+.guide-sources a { font-size:12px; color:var(--green); padding:3px 0; margin-right:8px; }
